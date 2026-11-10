@@ -1,4 +1,4 @@
-import { Request } from 'express'
+import { Request } from "express"
 
 // Admin types
 export interface AdminLoginRequest extends Request {
@@ -9,7 +9,7 @@ export interface AdminLoginRequest extends Request {
 }
 
 export interface AdminProfileRequest extends Request {
-  user: {
+  user?: {
     _id: string
     name: string
     email: string

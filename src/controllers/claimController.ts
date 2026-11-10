@@ -1,5 +1,5 @@
-import type { Request, Response } from 'express'
-import Claim from '../models/Claim'
+import type { Request, Response } from "express"
+import Claim from "../models/Claim"
 
 export const createClaim = async (req: Request, res: Response) => {
   const claim = new Claim(req.body)
