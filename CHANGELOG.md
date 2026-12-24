@@ -6,6 +6,13 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Unreleased]
 
+### Changed
+
+- Fuera la configuración antigua de ESLint (`.eslintrc.json`); la vigente es `eslint.config.mjs`.
+- README con la estructura común de todos los proyectos: logo, insignias, enlaces, qué es, stack, instalación, documentación, apoyo, licencia y autor.
+- CI con las acciones fijadas por SHA; plantillas de issues y de PR.
+- Dependencias a su última versión exacta. TypeScript sigue en 6.0 porque `typescript-eslint` aún no admite la 7.
+
 ## [2.0.0] — 2026-11-09
 
 Migración a Express 5 y Mongoose 9, con Node.js 26 (LTS) y dependencias exactas. Las rutas y respuestas de la API no cambian.
