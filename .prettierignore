@@ -3,3 +3,6 @@ node_modules
 coverage
 pnpm-lock.yaml
 .vercel
+.agents
+.claude
+skills-lock.json
